@@ -1,0 +1,39 @@
+<ESRI.Configuration xmlns="http://schemas.esri.com/Desktop/AddIns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>AI Agent (MCP)</Name>
+  <AddInID>{7d3c2a51-9f4e-4b8a-a6c2-3e5d81f0b9a4}</AddInID>
+  <Description>Toolbar AI AGENT (MCP): sinkron server MCP arcmap ke Claude, Codex, Antigravity, plus panel Server &amp; Log.</Description>
+  <Version>1.0</Version>
+  <Image>Images\sync.png</Image>
+  <Author>arcmap-mcp</Author>
+  <Company>arcmap-mcp</Company>
+  <Date>12/12/2026</Date>
+  <Targets>
+    <Target name="Desktop" version="10.8" />
+  </Targets>
+  <AddIn language="PYTHON" library="arcmap_mcp_addin.py" namespace="arcmap_mcp_addin">
+    <ArcMap>
+      <Commands>
+        <Button caption="Pengaturan" category="AI Agent (MCP)" class="BtnSettings" id="arcmap_mcp_addin.btn_settings" image="Images\settings.png" message="Atur jalur Python, skrip server, ArcGIS Python 2.7, ArcMap.exe, dan env server MCP." tip="Pengaturan MCP"><Help heading="Pengaturan">Buka tab Pengaturan di MCP Studio.</Help></Button>
+        <Button caption="Sinkron Klien MCP" category="AI Agent (MCP)" class="BtnSync" id="arcmap_mcp_addin.btn_sync" image="Images\sync.png" message="Daftarkan server MCP arcmap ke Claude Desktop, Claude Code, Codex, dan Antigravity." tip="Sinkron Klien MCP"><Help heading="Sinkron Klien MCP">Buka tab Sinkron Klien di MCP Studio.</Help></Button>
+        <Button caption="Sinkron Cepat" category="AI Agent (MCP)" class="BtnQuickSync" id="arcmap_mcp_addin.btn_quick" image="Images\quick.png" message="Sinkronkan ke semua aplikasi AI yang terpasang, tanpa membuka jendela." tip="Sinkron cepat ke semua klien"><Help heading="Sinkron Cepat">Satu klik: daftarkan ke semua klien yang terpasang.</Help></Button>
+        <Button caption="Server &amp; Log" category="AI Agent (MCP)" class="BtnServer" id="arcmap_mcp_addin.btn_server" image="Images\server.png" message="Tes server MCP, ping ArcMap, lihat proses server dan log job." tip="Server &amp; Log"><Help heading="Server &amp; Log">Buka tab Server &amp; Log di MCP Studio.</Help></Button>
+        <Button caption="Folder Config" category="AI Agent (MCP)" class="BtnFolder" id="arcmap_mcp_addin.btn_folder" image="Images\folder.png" message="Buka folder C:\arcmap-mcp di Explorer." tip="Buka folder arcmap-mcp"><Help heading="Folder Config">Buka folder server MCP.</Help></Button>
+      </Commands>
+      <Extensions>
+      </Extensions>
+      <Toolbars>
+        <Toolbar caption="AI AGENT (MCP)" category="AI Agent (MCP)" id="arcmap_mcp_addin.toolbar" showInitially="true">
+          <Items>
+            <Button refID="arcmap_mcp_addin.btn_settings" />
+            <Button refID="arcmap_mcp_addin.btn_sync" separator="true" />
+            <Button refID="arcmap_mcp_addin.btn_quick" />
+            <Button refID="arcmap_mcp_addin.btn_server" separator="true" />
+            <Button refID="arcmap_mcp_addin.btn_folder" />
+          </Items>
+        </Toolbar>
+      </Toolbars>
+      <Menus>
+      </Menus>
+    </ArcMap>
+  </AddIn>
+</ESRI.Configuration>
