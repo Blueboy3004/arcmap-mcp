@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Pengaturan lokal & cadangan (berisi jalur pribadi)
+studio/studio_settings.json
+*.bak-*
+*.tmp-studio
+claude_config_arcmap.json
+
+# Hasil build add-in (bangun ulang dengan install.bat / makeaddin.py,
+# atau lampirkan ke GitHub Release)
+addin/*.esriaddin
+
+# Data & model (jangan di-upload)
+*.pt
+*.onnx
+*.tif
+*.tiff
+*.img
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.sbn
+*.sbx
+*.gdb/
+*.mxd
+*.lyr
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
