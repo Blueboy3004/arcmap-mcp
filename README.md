@@ -4,6 +4,8 @@ Dibuat oleh **Muhammad Iqbal Maulana**. Kalau tool ini bermanfaat, dukung dengan
 
 [![LinkedIn](https://img.shields.io/badge/Follow-Muhammad%20Iqbal%20Maulana-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-iqbal-maulana-80939234a/)
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/blueboy3004-arcmap-mcp-hdn6pc?v=218f7364d9a5f4d188b17566f9d4924f)](https://m8ven.ai/mcp/blueboy3004-arcmap-mcp-hdn6pc?s=readme)
+
 Hubungkan **ArcGIS Desktop / ArcMap 10.x** ke asisten AI seperti **Claude (Desktop & Code)**, **Codex**, **Antigravity**, Cursor, dan klien lain yang mendukung **Model Context Protocol (MCP)**. Setelah terhubung, AI bisa mengendalikan ArcMap yang sedang terbuka: menambah layer, zoom, membaca tabel atribut, menjalankan geoprocessing `arcpy`, sampai memproses data besar dengan engine 64-bit.
 
 Gratis, open-source, dan sepenuhnya lokal. Tidak ada data yang dikirim ke server luar oleh tool ini.
